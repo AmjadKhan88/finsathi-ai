@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@theme {
+  --color-navy-50: #f1f5fa;
+  --color-navy-100: #e1e9f3;
+  --color-navy-700: #284664;
+  --color-navy-800: #1b3450;
+  --color-navy-900: #142b45;
+  --color-navy-950: #0b1c31;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--color-slate-50);
+  color: var(--color-slate-900);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.surface-card {
+  box-shadow: 0 1px 2px rgb(11 28 49 / 0.035), 0 6px 20px rgb(11 28 49 / 0.035);
+}
+
+[data-app-shell] :where(table) {
+  border-collapse: collapse;
+}
+
+[data-app-shell] :where(thead) {
+  background: #f5f7fa;
+  color: #475569;
+}
+
+[data-app-shell] :where(th) {
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.025em;
+}
+
+[data-app-shell] :where(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid #0d9488;
+  outline-offset: 2px;
+}
+
+.skeleton {
+  background: linear-gradient(100deg, #e5eaf0 25%, #f4f6f9 45%, #e5eaf0 65%);
+  background-size: 220% 100%;
+  animation: skeleton-shimmer 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-shimmer {
+  to { background-position: -220% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::selection {
+  background-color: var(--color-emerald-200);
+  color: var(--color-emerald-950);
+}
+
+/* Subtle blueprint grid used behind hero sections. */
+.bg-grid-slate {
+  background-image:
+    linear-gradient(to right, rgb(15 23 42 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(15 23 42 / 0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Urdu script blocks (assistant messages, bilingual labels). */
+.font-urdu {
+  font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Segoe UI", Tahoma, sans-serif;
+}

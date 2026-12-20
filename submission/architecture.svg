@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" role="img" aria-labelledby="title desc">
+  <title id="title">FinSathi AI system architecture</title>
+  <desc id="desc">The browser communicates with the Express API. The API exchanges records with MongoDB and sends financial tool results to Gemini for explanations.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#087e83"/>
+    </marker>
+    <linearGradient id="api" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#183b61"/><stop offset="1" stop-color="#10243e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="620" rx="24" fill="#f3f7fa"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="42" y="48" font-size="14" font-weight="700" letter-spacing="2" fill="#087e83">FINSATHI AI</text>
+    <text x="42" y="87" font-size="32" font-weight="700" fill="#10243e">System architecture</text>
+    <text x="42" y="116" font-size="16" fill="#486179">Recorded financial data flows through the API and its calculation tools.</text>
+    <g fill="none" stroke="#087e83" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)">
+      <path d="M292 286 H395"/>
+      <path d="M715 242 H765 V192 H823"/>
+      <path d="M715 328 H765 V430 H823"/>
+    </g>
+    <g font-size="13" font-weight="600" fill="#087e83" text-anchor="middle">
+      <text x="343" y="272">API calls</text>
+    </g>
+    <rect x="42" y="195" width="250" height="182" rx="18" fill="#fff" stroke="#cad9e4" stroke-width="2"/>
+    <rect x="62" y="216" width="40" height="32" rx="5" fill="#dff4f2"/>
+    <path d="M69 225 H95 M74 237 H90" fill="none" stroke="#087e83" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="62" y="278" font-size="21" font-weight="700" fill="#10243e">Web interface</text>
+    <text x="62" y="307" font-size="16" fill="#486179">Next.js · React</text>
+    <text x="62" y="333" font-size="15" fill="#486179">Dashboard, imports</text>
+    <text x="62" y="355" font-size="15" fill="#486179">and chat</text>
+    <rect x="395" y="184" width="320" height="204" rx="18" fill="url(#api)"/>
+    <text x="420" y="222" font-size="14" font-weight="700" letter-spacing="1" fill="#69dfcf">APPLICATION LAYER</text>
+    <text x="420" y="259" font-size="23" font-weight="700" fill="#fff">Express API</text>
+    <text x="420" y="290" font-size="16" fill="#d8e7f1">Transactions and budgets</text>
+    <text x="420" y="317" font-size="16" fill="#d8e7f1">Import processing</text>
+    <text x="420" y="344" font-size="16" fill="#d8e7f1">Financial tools and reports</text>
+    <rect x="823" y="133" width="254" height="142" rx="18" fill="#fff" stroke="#cad9e4" stroke-width="2"/>
+    <text x="845" y="170" font-size="14" font-weight="700" fill="#087e83">DATA STORE</text>
+    <text x="845" y="203" font-size="22" font-weight="700" fill="#10243e">MongoDB</text>
+    <text x="845" y="230" font-size="15" fill="#486179">Workspace records</text>
+    <rect x="823" y="361" width="254" height="142" rx="18" fill="#fff" stroke="#cad9e4" stroke-width="2"/>
+    <text x="845" y="397" font-size="14" font-weight="700" fill="#087e83">AI SERVICE</text>
+    <text x="845" y="430" font-size="22" font-weight="700" fill="#10243e">Google Gemini</text>
+    <text x="845" y="457" font-size="15" fill="#486179">Tool calls and explanations</text>
+    <path d="M42 542 H1077" stroke="#cad9e4"/>
+    <text x="42" y="574" font-size="15" fill="#486179">Financial totals are calculated by backend tools from recorded transactions.</text>
+    <text x="42" y="596" font-size="14" fill="#486179">No bank connection or money movement.</text>
+  </g>
+</svg>
