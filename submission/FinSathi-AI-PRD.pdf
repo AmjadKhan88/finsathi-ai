@@ -1,0 +1,242 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 5 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3521 >>
+stream
+0.0314 0.4941 0.5137 rg 0 834 595 8 re f
+BT /F2 10 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 804 Tm (FINSATHI AI) Tj ET
+BT /F2 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 403 804 Tm (PRODUCT REQUIREMENTS) Tj ET
+0.7922 0.8510 0.8941 rg 44 44 507 1 re f
+BT /F1 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 44 25 Tm (FinSathi AI  |  Product Requirements Document) Tj ET
+BT /F2 9 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 516 25 Tm (1 / 5) Tj ET
+BT /F2 25 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 763 Tm (FinSathi AI) Tj ET
+BT /F2 16 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 721 Tm (Product Requirements Document) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 692 Tm (Product lead - Amjad Ullah Version 1.0 | Hackathon MVP | 20 December 2026) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 662 Tm (Product summary) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 641 Tm (FinSathi AI is a PKR-based financial workspace for Pakistani individuals, freelancers and small) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 625 Tm (businesses. It combines transaction records, statement imports, budgets, reports and a) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 609 Tm (conversational financial assistant.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 579 Tm (Problem statement) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 558 Tm (Financial records are often spread across statements and spreadsheets. Manual entry and) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 542 Tm (inconsistent categories make it difficult to understand spending, compare months and separate) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 526 Tm (personal activity from business activity.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 496 Tm (Product vision) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 475 Tm (Help people turn recorded financial activity into a clear, actionable view of their income,) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 459 Tm (expenses and cash flow.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 429 Tm (Goals) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 408 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 408 Tm (Reduce manual entry through reviewed CSV and PDF imports.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 389 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 389 Tm (Make monthly spending and budget progress understandable at a glance.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 370 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 370 Tm (Let users ask questions about recorded finances in English or Urdu.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 351 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 351 Tm (Support separate personal and business workflows in one application.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 329 Tm (Primary users) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 308 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 308 Tm (Individuals who want to review spending and monthly budgets.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 289 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 289 Tm (Freelancers who manage client income alongside personal expenses.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 270 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 270 Tm (Small-business owners who track invoices, payments and cash flow.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3878 >>
+stream
+0.0314 0.4941 0.5137 rg 0 834 595 8 re f
+BT /F2 10 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 804 Tm (FINSATHI AI) Tj ET
+BT /F2 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 403 804 Tm (PRODUCT REQUIREMENTS) Tj ET
+0.7922 0.8510 0.8941 rg 44 44 507 1 re f
+BT /F1 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 44 25 Tm (FinSathi AI  |  Product Requirements Document) Tj ET
+BT /F2 9 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 516 25 Tm (2 / 5) Tj ET
+BT /F2 25 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 763 Tm (Scope and user journeys) Tj ET
+BT /F2 16 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 721 Tm (MVP experience) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 689 Tm (In scope) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 668 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 668 Tm (Account registration, sign-in and workspace selection.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 649 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 649 Tm (Manual transaction entry, editing, filtering and deletion.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 630 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 630 Tm (CSV and PDF statement review with editable rows and duplicate indicators.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 611 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 611 Tm (Monthly budgets, financial summaries, category breakdowns and CSV reports.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 592 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 592 Tm (Business invoices, customer and supplier payments, and cash-flow views.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 573 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 573 Tm (Gemini-assisted financial explanations and conversation history.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 551 Tm (Out of scope) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 530 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 530 Tm (Direct bank connections, transfers or payments.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 511 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 511 Tm (Verified bank balances, investment execution and guaranteed returns.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 492 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 492 Tm (Full double-entry accounting and automated tax filing.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 470 Tm (Journey A - Personal spending) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 449 Tm (The user signs in, selects Personal, uploads a statement and reviews extracted rows. After) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 433 Tm (confirmation, Overview reflects the saved records for the selected month. The user checks a) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 417 Tm (category budget and asks the assistant about spending.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 387 Tm (Journey B - Business finance) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 366 Tm (The user selects Business, reviews income and expenses, creates an invoice and records a) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 350 Tm (payment. The business dashboard and reports reflect the recorded activity.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 320 Tm (Journey C - Financial questions) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 299 Tm (The user asks a question in English or Urdu. The assistant requests relevant financial tool) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 283 Tm (results when data is needed, then explains the results. If records or AI service access are) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 267 Tm (unavailable, the interface communicates the limitation.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2796 >>
+stream
+0.0314 0.4941 0.5137 rg 0 834 595 8 re f
+BT /F2 10 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 804 Tm (FINSATHI AI) Tj ET
+BT /F2 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 403 804 Tm (PRODUCT REQUIREMENTS) Tj ET
+0.7922 0.8510 0.8941 rg 44 44 507 1 re f
+BT /F1 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 44 25 Tm (FinSathi AI  |  Product Requirements Document) Tj ET
+BT /F2 9 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 516 25 Tm (3 / 5) Tj ET
+BT /F2 25 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 763 Tm (Functional requirements) Tj ET
+BT /F2 16 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 721 Tm (Priority P0 - Core financial workflow) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 689 Tm (FR-01 | Accounts and workspaces) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 668 Tm (Users can register, sign in and select a personal or business workspace. Acceptance: switching) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 652 Tm (workspaces updates the displayed records and reports for the selected workspace.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 622 Tm (FR-02 | Transactions) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 601 Tm (Users can create, view, edit, filter and delete income and expense records in PKR. Acceptance: a) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 585 Tm (saved change appears in the selected workspace and is reflected in subsequent summaries.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 555 Tm (FR-03 | Statement imports) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 534 Tm (Users can upload supported CSV or PDF statements, review extracted rows, edit values and) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 518 Tm (confirm selected records. Acceptance: preview appears before records are saved; invalid rows) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 502 Tm (and possible duplicates are visible for review.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 472 Tm (FR-04 | Dashboard) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 451 Tm (Overview displays recorded income, expenses, net balance and savings rate for the selected) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 435 Tm (month. Acceptance: totals agree with the underlying recorded transactions. When income is zero,) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 419 Tm (savings rate is shown as unavailable.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 389 Tm (FR-05 | Budgets and reports) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 368 Tm (Users can set monthly category limits, view spending progress and download a CSV report.) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 352 Tm (Acceptance: category spending and remaining budget match the selected month and workspace.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2947 >>
+stream
+0.0314 0.4941 0.5137 rg 0 834 595 8 re f
+BT /F2 10 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 804 Tm (FINSATHI AI) Tj ET
+BT /F2 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 403 804 Tm (PRODUCT REQUIREMENTS) Tj ET
+0.7922 0.8510 0.8941 rg 44 44 507 1 re f
+BT /F1 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 44 25 Tm (FinSathi AI  |  Product Requirements Document) Tj ET
+BT /F2 9 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 516 25 Tm (4 / 5) Tj ET
+BT /F2 25 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 763 Tm (Functional requirements) Tj ET
+BT /F2 16 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 721 Tm (Priority P0 - Assistant and business) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 689 Tm (FR-06 | Financial assistant) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 668 Tm (Users can ask about recorded spending, budgets, affordability and savings. Acceptance:) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 652 Tm (data-dependent answers use backend financial tool results, identify missing records and) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 636 Tm (distinguish recorded balance from verified bank funds.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 606 Tm (FR-07 | Conversation history) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 585 Tm (Users can start a conversation, revisit history and view available tool activity. Acceptance: the) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 569 Tm (interface shows tool activity only when the backend reports a tool call.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 539 Tm (FR-08 | Business finance) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 518 Tm (Users can track invoices and customer or supplier payments in a business workspace.) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 502 Tm (Acceptance: recorded payments update invoice progress and appear in the relevant cash-flow) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 486 Tm (records.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 456 Tm (FR-09 | Responsive experience) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 435 Tm (The interface provides navigation, readable tables and clear loading, empty and error states) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 419 Tm (across screen sizes. Acceptance: key workflows remain usable on desktop, tablet and mobile) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 403 Tm (layouts.) Tj ET
+BT /F2 16 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 376 Tm (Priority P1 - Enhanced extraction) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 347 Tm (Optional AI-assisted PDF extraction can help with statements that deterministic parsing cannot) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 331 Tm (interpret. Acceptance: extracted rows remain reviewable before confirmation, and unsupported) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 315 Tm (files receive a meaningful message.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4260 >>
+stream
+0.0314 0.4941 0.5137 rg 0 834 595 8 re f
+BT /F2 10 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 804 Tm (FINSATHI AI) Tj ET
+BT /F2 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 403 804 Tm (PRODUCT REQUIREMENTS) Tj ET
+0.7922 0.8510 0.8941 rg 44 44 507 1 re f
+BT /F1 9 Tf 0.2824 0.3804 0.4745 rg 1 0 0 1 44 25 Tm (FinSathi AI  |  Product Requirements Document) Tj ET
+BT /F2 9 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 516 25 Tm (5 / 5) Tj ET
+BT /F2 25 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 763 Tm (Quality and delivery) Tj ET
+BT /F2 16 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 44 721 Tm (Product rules) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 689 Tm (Financial accuracy) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 668 Tm (Store and calculate monetary values in integer paisa. Net balance equals recorded income minus) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 652 Tm (recorded expenses. Savings rate is net balance divided by income when income is positive. Display) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 636 Tm (the selected reporting period with totals.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 606 Tm (Data and language) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 585 Tm (Personal and business views must remain distinct. The assistant should explain figures in English) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 569 Tm (or Urdu and avoid inventing financial records. Users must confirm imported rows before they) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 553 Tm (appear in the ledger.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 523 Tm (Reliability and usability) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 502 Tm (Show useful messages for invalid files, missing data and unavailable services. Keep the primary) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 486 Tm (actions discoverable and forms readable on smaller screens. Record and display the origin of) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 470 Tm (imported transactions where available.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 440 Tm (Proposed success measures) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 419 Tm (These are proposed evaluation measures for a future pilot. No production measurement is) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 403 Tm (claimed.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 376 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 376 Tm (Import completion rate - confirmed imports divided by started imports.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 357 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 357 Tm (Time to first insight - elapsed time from first sign-in to viewing a populated dashboard.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 338 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 338 Tm (Answer grounding - share of sampled data-dependent answers supported by displayed tool) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 322 Tm (results.) Tj ET
+BT /F2 11 Tf 0.0314 0.4941 0.5137 rg 1 0 0 1 45 303 Tm (-) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 303 Tm (Task completion - users able to import a statement, inspect a budget and switch workspaces) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 59 287 Tm (during a moderated demo.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 265 Tm (Delivery status and dependencies) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 244 Tm (The MVP includes the application, API and demo materials. MongoDB is required for persistent) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 228 Tm (records and Gemini configuration is required for live AI. Builds and selected functional tests) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 212 Tm (passed locally. Live Gemini and device inspection remain unverified. A PDF cleanup assertion) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 196 Tm (failed in local integration testing and remains open.) Tj ET
+BT /F2 13 Tf 0.0627 0.1412 0.2431 rg 1 0 0 1 44 166 Tm (Ownership) Tj ET
+BT /F1 11 Tf 0.1373 0.2314 0.3216 rg 1 0 0 1 44 145 Tm (Amjad Ullah - Solo developer and project lead.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000142 00000 n 
+0000000212 00000 n 
+0000000287 00000 n 
+0000003860 00000 n 
+0000003996 00000 n 
+0000007926 00000 n 
+0000008062 00000 n 
+0000010910 00000 n 
+0000011047 00000 n 
+0000014047 00000 n 
+0000014185 00000 n 
+0000018498 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+18636
+%%EOF

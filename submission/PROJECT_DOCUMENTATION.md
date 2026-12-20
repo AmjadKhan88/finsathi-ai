@@ -57,6 +57,6 @@ Frontend and backend builds, TypeScript and lint checks passed. Selected financi
 
 ## Team
 
-Project lead and solo developer — Amjad ullah.
+Project lead and solo developer — Amjad Ullah.
 
 The screenshot requires teams of 4–6 including the leader. Confirm eligibility with the organizer or join a team before submitting.
